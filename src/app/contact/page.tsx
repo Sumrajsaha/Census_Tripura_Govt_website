@@ -7,7 +7,7 @@ export default function Contact() {
   return (
     <div style={{ backgroundColor: '#FFFFFF', minHeight: '80vh', padding: '60px 0' }}>
       <div className="container" style={{ padding: '0 24px' }}>
-        
+
         {/* Header Section */}
         <div style={{ textAlign: 'center', marginBottom: '48px' }}>
           <p style={{ color: 'var(--secondary-color)', fontSize: '1rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', margin: '0 0 12px' }}>
@@ -19,10 +19,10 @@ export default function Contact() {
         </div>
 
         {/* Content Layout */}
-        <div style={{ 
-          display: 'flex', 
-          flexWrap: 'wrap', 
-          gap: '40px', 
+        <div style={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          gap: '40px',
           alignItems: 'center',
           backgroundColor: '#fff',
           borderRadius: '24px',
@@ -30,38 +30,38 @@ export default function Contact() {
           boxShadow: '0 20px 40px rgba(0,0,0,0.05)',
           border: '1px solid #e2e8f0'
         }}>
-          
+
           {/* Image Section - Displays the WHOLE image uncropped */}
           <div style={{ flex: '1 1 450px', display: 'flex', justifyContent: 'center' }}>
-            <img 
-              src="/directorate_building.jpeg" 
-              alt="Directorate of Census Operations, Tripura Building" 
-              style={{ 
-                width: '100%', 
-                maxHeight: '700px', 
-                objectFit: 'contain', 
+            <img
+              src="/directorate_building.jpeg"
+              alt="Directorate of Census Operations, Tripura Building"
+              style={{
+                width: '100%',
+                maxHeight: '700px',
+                objectFit: 'contain',
                 borderRadius: '16px',
                 boxShadow: '0 10px 30px rgba(0,0,0,0.1)'
-              }} 
+              }}
             />
           </div>
 
           {/* Contact Details Section */}
           <div style={{ flex: '1 1 400px', display: 'flex', flexDirection: 'column', gap: '32px' }}>
-            
+
             <div style={{ display: 'flex', flexDirection: 'column', gap: '28px' }}>
-              
+
               {/* Address */}
               <div style={{ display: 'flex', gap: '20px', alignItems: 'flex-start' }}>
                 <div style={{ width: '50px', height: '50px', borderRadius: '12px', backgroundColor: '#eff6ff', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" />
                   </svg>
                 </div>
                 <div>
                   <p style={{ fontWeight: 700, color: 'var(--primary-color)', margin: '0 0 8px', fontSize: '1rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Address</p>
                   <p style={{ color: '#334155', lineHeight: 1.7, margin: 0, fontSize: '1.05rem', fontWeight: 500 }}>
-                    Ramnagar Lane 1, By Lane-2 (Left Side)<br />
+                    Ramnagar Road No. 1, By Lane-2 (Left Side)<br />
                     Agartala, Tripura – 799002
                   </p>
                 </div>
@@ -71,7 +71,7 @@ export default function Contact() {
               <div style={{ display: 'flex', gap: '20px', alignItems: 'flex-start' }}>
                 <div style={{ width: '50px', height: '50px', borderRadius: '12px', backgroundColor: '#f0fdf4', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.62 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.89a16 16 0 0 0 5.94 5.94l.87-.87a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/>
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.62 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.89a16 16 0 0 0 5.94 5.94l.87-.87a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z" />
                   </svg>
                 </div>
                 <div>
@@ -84,7 +84,7 @@ export default function Contact() {
               <div style={{ display: 'flex', gap: '20px', alignItems: 'flex-start' }}>
                 <div style={{ width: '50px', height: '50px', borderRadius: '12px', backgroundColor: '#fdf4ff', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" />
                   </svg>
                 </div>
                 <div>
@@ -112,7 +112,7 @@ export default function Contact() {
                 }}
               >
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" />
                 </svg>
                 View On Google Map
               </a>
