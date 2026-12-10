@@ -61,7 +61,7 @@ export default function Contact() {
                 <div>
                   <p style={{ fontWeight: 700, color: 'var(--primary-color)', margin: '0 0 8px', fontSize: '1rem', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Address</p>
                   <p style={{ color: '#334155', lineHeight: 1.7, margin: 0, fontSize: '1.05rem', fontWeight: 500 }}>
-                    Ramnagar Road No. 1, By Lane-2 (Left Side)<br />
+                    Ramnagar  Road No. 1, By Lane-2 (Left Side)<br />
                     Agartala, Tripura – 799002
                   </p>
                 </div>
